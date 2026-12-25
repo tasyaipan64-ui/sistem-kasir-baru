@@ -22,3 +22,9 @@ Database menggunakan MySQL. File struktur database tersedia di folder `database`
 
 ## Catatan
 Proyek ini dibuat sebagai bagian dari pembelajaran dan pengembangan keterampilan pemrograman web.
+
+## Demo Website
+
+Website dapat diakses melalui tautan berikut:
+
+[Klik di sini untuk membuka Sistem Informasi Kasir](MASUKKAN_LINK_WEBSITE_KAMU)
